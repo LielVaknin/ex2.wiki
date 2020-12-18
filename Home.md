@@ -1,5 +1,5 @@
 
-*Welcome to the Catch Them All wiki!*
+*Welcome to Catch Them All wiki!*
 
 #### The main goal of the project
 
