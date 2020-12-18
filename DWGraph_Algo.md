@@ -19,7 +19,7 @@ Using Dijkstra's algorithm (shortestPathDist).
 * *public boolean save(String file)* - Saves this directed weighted graph to the given file name - in JSON format using [gson](https://en.wikipedia.org/wiki/Gson) library.
 * *public boolean load(String file)* - Loads a graph in JSON format using [gson](https://en.wikipedia.org/wiki/Gson) library to this graph algorithm. If the file was successfully loaded - the underlying graph of this class will be changed (to the loaded one), in case the graph was not loaded the original graph should remain "as is".
 
-#### Private Methods
+#### Private Methods 
 * *private void dfsVisit(directed_weighted_graph graph, node_data src)* -
 * *private void DFS(node_data src)* - 
 * *private void DFS(node_data src)* - 
