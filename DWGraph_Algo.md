@@ -9,7 +9,7 @@ The class includes a set of operations applicable on the graph g.
 * *Default constructor* - creates a new empty graph.
 * *public void init(directed_weighted_graph g)* - This method initializes the graph with the set of algorithms operates on.
 * *public directed_weighted_graph getGraph()* -  Returns the underlying graph of which this class works.
-* *public directed_weighted_graph copy()* - Computes a deep copy of this weighted graph.
+* *public directed_weighted_graph copy()* - Performs a deep copy of this weighted graph.
 * *public boolean isConnected()* -  Returns true if and only if (iff) there is a valid path from every node to each other node,rturnes true if this graph is connected, false if not.
 * *public double shortestPathDist(int src, int dest)* - Returns the length of the shortest path between src to dest,
 if there is no such path returns -1, using Dijkstra's algorithm (private method).
