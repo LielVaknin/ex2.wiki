@@ -2,7 +2,7 @@ This class implements the directed_weighted_graph interface.
 It represents a directed weighted graph.
 
 fields in this class: 
-MC (Mode Count) - counts changes in the graph
+MC (Mode Count) - counts changes in the graph<br />
 private int nodeSize - represents the number of nodes in the graph.
 private int edgeSize - represents the number of directed edges in the graph.
 public HashMap<Integer, node_data> nodes - represents a list of all nodes in the graph.
