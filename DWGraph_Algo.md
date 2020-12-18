@@ -17,8 +17,7 @@ if there is no such path returns -1, using Dijkstra's algorithm (private method)
 src --> n1 --> n2 -->...dest, if no such path - returns null.
 Using Dijkstra's algorithm (shortestPathDist).
 * *public boolean save(String file)* - Saves this directed weighted graph to the given file name - in JSON format using [gson](https://en.wikipedia.org/wiki/Gson) library.
-* save(String file_name) - Saves the directed weighted graph to a file.
-* *public boolean load(String file)* - Loads a graph to this graph algorithm. If the file was successfully loaded - the underlying graph of this class will be changed (to the loaded one), in case the graph was not loaded the original graph should remain "as is".
+* *public boolean load(String file)* - Loads a graph in JSON format using [gson](https://en.wikipedia.org/wiki/Gson) library to this graph algorithm. If the file was successfully loaded - the underlying graph of this class will be changed (to the loaded one), in case the graph was not loaded the original graph should remain "as is".
 
 Private Methods
 * *private void dfsVisit(directed_weighted_graph graph, node_data src)* -
