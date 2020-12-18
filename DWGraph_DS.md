@@ -15,7 +15,7 @@ The reason for using this data structure is because operations like adding / rem
 #### DWGraph_DS methods: <br />
 * *Default constructor* - Creates a new empty graph.
 * *Copy constructor* - Performs a deep copy of a given graph. 
-* *public node_data getNode(int key)* - Returns the node_info by the node_id.
+* *public node_data getNode(int key)* - Returns the node_data by the node_id.
 * *public edge_data getEdge(int src, int dest)* - Returns the data of the edge (src,dest), null if none.
 * *public void addNode(node_data n)* - Adds a new node to the graph with a given node_data.
 * *public void connect(int src, int dest, double w)* - Connects an edge with weight w between node src to node dest.
