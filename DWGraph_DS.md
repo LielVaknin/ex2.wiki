@@ -10,7 +10,7 @@ It represents a directed weighted graph.
 
 Both lists which mentioned above implemented in a data structure - HashMap.<br />
 The first one implemented with a HashMap and the second with a HashMap in a HashMap.<br />
-The reason for using this data structure is because operations like adding / removing / searching executes at time complexity O(1).<br />
+The reason for using this data structure is because operations like adding / removing / searching executes at time complexity O(1).
 
 
 
