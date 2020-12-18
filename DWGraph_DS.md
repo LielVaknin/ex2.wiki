@@ -2,18 +2,18 @@ This class includes in the api package and implements the directed_weighted_grap
 It represents a directed weighted graph.
 
 #### Fields in this class: <br />
-* *private int MC* (Mode Count) - counts changes in the graph<br />
-* *private int nodeSize* - represents the number of nodes in the graph.<br />
-* *private int edgeSize* - represents the number of directed edges in the graph.<br />
-* *public HashMap<Integer, node_data> nodes* - represents a list of all nodes in the graph.<br />
-* *private HashMap<Integer, HashMap<Integer, edge_data>> edges* - a list of all nodes that each one contains its list of neighbors and each neighbor contains<br /> the data of the directed edge between the node itself and the neighbor node.<br />
+* *private int MC* (Mode Count) - Counts changes in the graph<br />
+* *private int nodeSize* - Represents the number of nodes in the graph.<br />
+* *private int edgeSize* - Represents the number of directed edges in the graph.<br />
+* *public HashMap<Integer, node_data> nodes* - Represents a list of all nodes in the graph.<br />
+* *private HashMap<Integer, HashMap<Integer, edge_data>> edges* - A list of all nodes that each one contains its list of neighbors and each neighbor contains<br /> the data of the directed edge between the node itself and the neighbor node.<br />
 
 Both lists which mentioned above implemented in a data structure - HashMap.<br />
 The first one implemented with a HashMap and the second with a HashMap in a HashMap.<br />
 The reason for using this data structure is because operations like adding / removing / searching executes at time complexity O(1).
 
 #### DWGraph_DS methods: <br />
-* *Default constructor* - creates a new empty graph.
+* *Default constructor* - Creates a new empty graph.
 * *Copy constructor* - Performs a deep copy of a given graph. 
 * * public node_data getNode(int key)* - Returns the node_info by the node_id.
 * *public edge_data getEdge(int src, int dest)* - Returns the data of the edge (src,dest), null if none.
