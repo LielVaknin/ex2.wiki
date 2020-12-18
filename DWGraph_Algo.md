@@ -1,5 +1,3 @@
-### DWGraph_Algo class
-
 This class implements the dw_graph_algorithms interface.
 It represents a Directed Weighted Graph Theory algorithms.
 
