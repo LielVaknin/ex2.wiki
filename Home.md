@@ -4,7 +4,7 @@
 #### The main goal of the project
 
 * Develop a directed weighted graph for the game use
-* Develop logic for the game in which a group of agents must perform movement tasks on a directed weighted graph
+* Develop logic for the game in which a group of agents must perform movement on a directed weighted graph
 * Agents need to catch as many pokemons as possible and perform minimum moves during the limited time of the game
 * Making graphical user interface for the game
 
