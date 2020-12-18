@@ -1,4 +1,4 @@
-This class implements the directed_weighted_graph interface.
+This class includes in the api package and implements the directed_weighted_graph interface.
 It represents a directed weighted graph.
 
 #### Fields in this class: <br />
