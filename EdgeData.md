@@ -1,4 +1,4 @@
-This class includes in the api package and implements the edge_data interface.
+This class includes in the api package and implements the edge_data interface.<br />
 It represents the set of operations applicable on a directional edge in a directed weighted graph.
 
 #### Fields in this class:
