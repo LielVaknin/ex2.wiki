@@ -3,13 +3,13 @@ It represents the arena of the game and manages the logic of the game in it.
 
 #### Fields in this class:
 
-* *static final double EPS1 = 0.001, EPS2 = EPS1 * EPS1, EPS = EPS2
-* *final dw_graph_algorithms graphAlgo 
-* *List<CL_Agent> agents - Represents the list of agents in the game.
-* *List<CL_Pokemon> pokemons - Represents the list of pokemons in the game.
-* *final game_service game - Represents the game from the server.
-* *final int level - Represents a level in the game.
-* *final int numAgents - Represents the number of agents at this specific level of the game.
+* *static final double EPS1 = 0.001, EPS2 = EPS1 * EPS1, EPS = EPS2*
+* *final dw_graph_algorithms graphAlgo*
+* *List<CL_Agent> agents* - Represents the list of agents in the game.
+* *List<CL_Pokemon> pokemons* - Represents the list of pokemons in the game.
+* *final game_service game* - Represents the game from the server.
+* *final int level* - Represents a level in the game.
+* *final int numAgents* - Represents the number of agents at this specific level of the game.
 
 #### Arena methods:
 
