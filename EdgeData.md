@@ -2,6 +2,7 @@ This class includes in the api package and implements the edge_data interface.
 It represents the set of operations applicable on a directional edge in a directed weighted graph.
 
 #### Fields in this class:
+
 * *private int src* - Represents the key of the source node of the directed edge.
 * *private int dest* - Represents the key of the destination node of the directed edge.
 * *private double edgeWeight* - Represents the weight of the directed edge.
