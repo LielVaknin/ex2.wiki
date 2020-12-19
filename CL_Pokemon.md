@@ -22,5 +22,4 @@ if type == -1 the pokemon is on falling edge, if type == 1 the pokemon is on ris
 String toString() - Returns a String which represents the value and type of this pokemon.
 // comperator
 
-
 ![pokemon](https://github.com/LielVaknin/ex2/blob/master/resources/pokemon.png)
