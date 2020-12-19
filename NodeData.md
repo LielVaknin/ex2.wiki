@@ -1,4 +1,4 @@
-This class includes in the api package and implements the node_data interface.
+This class includes in the api package and implements the node_data interface.<br />
 It represents the set of operations applicable on a node in a directed weighted graph.
 
 ### Fields in this class:
