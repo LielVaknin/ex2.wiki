@@ -12,7 +12,8 @@ It represents a pokemon in the game.
 
 #### CL_Pokemon methods:
 
-* *Constructor* -  public CL_Pokemon(double value, int type, geo_location pos, directed_weighted_graph g),also uses the updateEdge method for setting the edge on which the pokemon is on.
+* *Constructor - public CL_Pokemon(double value, int type, geo_location pos, directed_weighted_graph g)*,<br />
+also uses the updateEdge method for setting the edge on which the pokemon is on.
 * *public edge_data getEdge()* - Returns the edge which the pokemon is stands on.
 * *public double getValue()* - Returns the value of the pokemon.
 * *public int getType()* - Returns the type of the pokemon.<br />
