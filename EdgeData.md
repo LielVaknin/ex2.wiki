@@ -11,7 +11,7 @@ It represents the set of operations applicable on a directional edge in a direct
 
 #### EdgeData methods
 
-* *Constructor* - gets src, dest and edgeWeight and build a new edge.
+* *Constructor* - gets src, dest and edgeWeight and builds a new edge.
 * *Copy constructor* - Performs a deep copy of a given edge.
 * *int getSrc()* - Returns the id of the source node of this edge.
 * *int getDest()* - Returns the id of the destination node of this edge.
