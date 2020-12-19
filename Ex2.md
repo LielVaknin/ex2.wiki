@@ -1,0 +1,1 @@
+This class contains the "main" method which runs the whole project.
