@@ -27,6 +27,7 @@ The reason for using this data structure is because operations like adding / rem
 * *public int edgeSize()* - Returns the number of directional edges in the graph.
 * *public int getMC()* - Returns the Mode Count - for testing changes in the graph.
 * *public String toString()* - Returns a string which represents all the nodes in the graph by their keys and the neighbors for each one of them. 
+* *Equals & hashCode* methods.
 
   
 
