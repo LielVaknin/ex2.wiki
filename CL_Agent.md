@@ -12,7 +12,7 @@ It represents an agent in the game.
 
 #### CL_Agent methods:
 
-* *Constructor* - public CL_Agent(int id, double value, int src, int dest, double speed, geo_location pos)
+* *Constructor - public CL_Agent(int id, double value, int src, int dest, double speed, geo_location pos)*
 * *int getId()* - Returns the id of the agent.
 * *void setId(int id)* - Allows to set the id of the agent.
 * *double getValue()* - Returns the value of the agent.
