@@ -19,7 +19,7 @@ It represents a pokemon in the game.
 if type == -1 the pokemon is on falling edge, if type == 1 the pokemon is on rising edge.
 * *public geo_location getPos()* - Returns geo location <x,y,z>, aka Point3D of the pokemon.
 * *public static void updateEdge(CL_Pokemon pok, directed_weighted_graph g)* - This method finds on which edge the given pokemon is on and sets this edge to be the pokemon's edge. 
-String toString() - Returns a String which represents the value and type of this pokemon.
+* *String toString()* - Returns a String which represents the value and type of this pokemon.
 // comperator
 
 ![pokemon](https://github.com/LielVaknin/ex2/blob/master/resources/pokemon.png)
