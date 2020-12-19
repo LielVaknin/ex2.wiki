@@ -9,7 +9,6 @@ It represents an agent in the game.
 * *int dest*
 * *double speed*
 * *geo_location pos*
-//* *private List<node_data> shortestPathToPokemon*
 
 #### CL_Agent methods:
 
