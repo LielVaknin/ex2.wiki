@@ -28,6 +28,7 @@ It represents an agent in the game.
 //* *public List<node_data> getShortestPathToPokemon()* - 
 //* *public void setShortestPathToPokemon(List<node_data> shortestPathToPokemon)* -
 
+<br />
 ![Agent](https://github.com/LielVaknin/ex2/blob/master/resources/agent.png)
 
 
