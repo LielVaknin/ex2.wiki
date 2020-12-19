@@ -1,4 +1,4 @@
-This class includes in the api package and implements the dw_graph_algorithms interface.
+This class includes in the api package and implements the dw_graph_algorithms interface.<br />
 It represents a Directed Weighted Graph Theory algorithms.
 
 * There is 1 field in this class called g which its type is directed_weighted_graph interface.
