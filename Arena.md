@@ -13,7 +13,7 @@ It represents the arena of the game and manages the logic of the game in it.
 
 #### Arena methods:
 
-* *Constructor* - gets a level, builds a new game using the game server, [jsonToObject](https://github.com/LielVaknin/ex2/wiki/jsonToObject) class's methods and places the agents in their first position before the game begins.
+* *Constructor* - gets a level, builds a new game using the game server, [jsonToObject](https://github.com/LielVaknin/ex2/wiki/jsonToObject) class's methods and places the agents in their first position before the game begins using startPositionOfAgents() method in this class.
 * *public dw_graph_algorithms getGraphAlgo()* - Returns the graph of this level of the game.
 * *public game_service gatGame()* - Returns the game in specific level.
 * *public List<CL_Agent> getAgents()* - Returns a List of agents.
