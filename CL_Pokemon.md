@@ -3,7 +3,7 @@ It represents a pokemon in the game.
 
 #### Fields in this class:
 
-* *static final double EPS1 = 0.001, EPS2=EPS1*EPS1, EPS=EPS2* 
+* *static final double EPS1 = 0.001, EPS2 = EPS1 * EPS1, EPS = EPS2*
 * *int id* 
 * *double value*
 * *int type* - Represents if the pokemon is on rising / falling edge.
