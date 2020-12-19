@@ -26,7 +26,7 @@ It represents an agent in the game.
 * *geo_location getPos()* - Returns geo location <x,y,z>, aka Point3D of the agent.
 * *void setPos(geo_location pos)* - Allows to set the geo location <x,y,z>, aka Point3D of the agent.
 //* *public List<node_data> getShortestPathToPokemon()* - 
-//* *public void setShortestPathToPokemon(List<node_data> shortestPathToPokemon)* - <br />
+//* *public void setShortestPathToPokemon(List<node_data> shortestPathToPokemon)* - 
 
 
 ![Agent](https://github.com/LielVaknin/ex2/blob/master/resources/agent.png)
