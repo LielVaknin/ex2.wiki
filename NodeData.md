@@ -21,7 +21,7 @@ It represents the set of operations applicable on a node in a directed weighted 
 * *String getInfo()* - Returns the remark (meta data) associated with this node.
 * *void setInfo(String s)* - Allows changing the remark (meta data) associated with this node.
 * *int getTag()* - Returns temporal data which can be used by algorithms.
-* *void setTag(int t) - Allows setting the "tag" value for temporal marking an node - common practice for marking by algorithms.
+* *void setTag(int t)* - Allows setting the "tag" value for temporal marking an node - common practice for marking by algorithms.
 * *String toString()* - Returns a String which represents the key of this node.
 * *boolean equals(Object o)* - Equals method.
 * *Equals & hashCode* methods.
