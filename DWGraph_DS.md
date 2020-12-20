@@ -6,7 +6,7 @@ It represents a directed weighted graph.
 * *int nodeSize* - Represents the number of nodes in the graph.<br />
 * *int edgeSize* - Represents the number of directional edges in the graph.<br />
 * *HashMap<Integer, node_data> nodes* - Represents a list of all nodes in the graph.<br />
-* *HashMap<Integer, HashMap<Integer, edge_data>> edges* - A list of all nodes that each one contains its list of neighbors and each neighbor contains<br /> the data of the directed edge between the node itself and the neighbor node.<br />
+* *HashMap<Integer, HashMap<Integer, edge_data>> edges* - A list of all nodes that each one contains its list of neighbors and each neighbor contains the data of the directed edge between the node itself and the neighbor node.<br />
 
 Both lists which mentioned above implemented in a data structure - HashMap.<br />
 The first one implemented with a HashMap and the second with a HashMap in a HashMap.<br />
