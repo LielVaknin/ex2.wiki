@@ -10,6 +10,6 @@ There are 3 classes in the Gui package:
 
 ### Constructors
 * *Frame class - Frame(Arena arena).* 
-* *loginPanel class - gamePanel(Arena arena).*
-* *gamePanel class - loginPanel().*
+* *loginPanel class - loginPanel().*
+* *gamePanel class - gamePanel(Arena arena).*
 
