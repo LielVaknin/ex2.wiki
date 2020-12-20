@@ -1,4 +1,4 @@
-This class includes in the gameClient package.<br />
+This class included in the gameClient package.<br />
 It represents a pokemon in the game.
 
 #### Fields in this class:
