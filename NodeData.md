@@ -11,8 +11,11 @@ It represents the set of operations applicable on a node in a directed weighted 
 
 #### NodeData methods
 
-* *Copy constructor* - Performs a deep copy of a given node.
-* *void setKey(int k)* - 
+* *Constructors -* <br />
+1.*Default constructor: NodeData().*<br />
+2.*Constructor: NodeData(int id).*<br />
+3.*Copy constructor: NodeData(node_data node)* - Performs a deep copy of a given node.<br />
+* *void setKey(int k)* - Gives a new key to the node which built in the default constructor.
 * *int getKey()* - Returns the key (id) associated with this node.
 * *geo_location getLocation()* - Returns the location of this node, if none returns null.
 * *void setLocation(geo_location p)* - Allows changing this node's geo location.
@@ -22,6 +25,4 @@ It represents the set of operations applicable on a node in a directed weighted 
 * *void setInfo(String s)* - Allows changing the remark (meta data) associated with this node.
 * *int getTag()* - Returns temporal data which can be used by algorithms.
 * *void setTag(int t)* - Allows setting the "tag" value for temporal marking an node - common practice for marking by algorithms.
-* *String toString()* - Returns a String which represents the key of this node.
-* *boolean equals(Object o)* - Equals method.
-* *Equals & hashCode* methods.
+* *String toString()* - String which represents the key of this node.
