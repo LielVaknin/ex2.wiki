@@ -12,8 +12,8 @@ It represents the set of operations applicable on a directional edge in a direct
 #### EdgeData methods
 
 * *Constructors -*<br />
-1. *Constructor: public EdgeData(int src,int dest, double edgeWeight).*<br />
-2. *Copy constructor: public EdgeData(edge_data e)* - Performs a deep copy of a given edge.<br />
+1. *Constructor: EdgeData(int src,int dest, double edgeWeight).*<br />
+2. *Copy constructor: EdgeData(edge_data e)* - Performs a deep copy of a given edge.<br />
 * *int getSrc()* - Returns the key of the source node of this edge.
 * *int getDest()* - Returns the key of the destination node of this edge.
 * *double getWeight()* - Returns the weight of this edge (positive value).
