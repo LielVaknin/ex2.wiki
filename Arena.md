@@ -1,4 +1,4 @@
-This class includes in the gameClient package.<br />
+This class included in the gameClient package.<br />
 It represents the arena of the game and manages the logic of the game in it.
 
 #### Fields in this class:
