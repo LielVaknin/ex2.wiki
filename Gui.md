@@ -2,11 +2,11 @@
 
 There are 3 classes in the Gui package:
 
-#### Frame class - displays the gamePanel.
-#### loginPanel class - displays the game arena window.
-#### gamePanel class - displays the login window of the game.
+#### Frame class - Displays the gamePanel.
+#### loginPanel class - Displays the login window of the game.
+#### gamePanel class - Displays the game arena window.
 
-In Frame class there is an update method which updates the frame during the game all the time.
+* *void update(int score)* - In Frame class there is an update method which updates the frame during the game all the time.
 
 ### Constructors
 * *Frame class - Frame(Arena arena).* 
