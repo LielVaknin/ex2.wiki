@@ -14,11 +14,11 @@ It represents a pokemon in the game.
 
 * *Constructor - public CL_Pokemon(double value, int type, geo_location pos, directed_weighted_graph g)*,<br />
 also updates the edge which the pokemon is stands on.
-* *public edge_data getEdge()* - Returns the edge which the pokemon is stands on.
-* *public double getValue()* - Returns the value of the pokemon.
-* *public int getType()* - Returns the type of the pokemon.<br />
+* *public edge_data getEdge()* - Returns the edge which this pokemon is stands on.
+* *public double getValue()* - Returns the value of this pokemon.
+* *public int getType()* - Returns the type of this pokemon.<br />
 if type == -1 the pokemon is on falling edge, if type == 1 the pokemon is on rising edge.
-* *public geo_location getPos()* - Returns geo location <x,y,z>, aka Point3D, of the pokemon.
-* *String toString()* - Returns a String which represents the value and type of this pokemon.
+* *public geo_location getPos()* - Returns geo location <x,y,z>, aka Point3D, of this pokemon.
+* *String toString()* - String which represents the value and type of this pokemon.
 
 ![pokemon](https://github.com/LielVaknin/ex2/blob/master/resources/pokemon.png)
