@@ -3,11 +3,11 @@ It represents the set of operations applicable on a directional edge in a direct
 
 #### Fields in this class:
 
-* *int src* - Represents the key of the source node of the directed edge.
-* *int dest* - Represents the key of the destination node of the directed edge.
-* *double edgeWeight* - Represents the weight of the directed edge.
-* *String edgeInfo* - 
-* *int edgeTag* - 
+* *int src*
+* *int dest* 
+* *double edgeWeight* 
+* *String edgeInfo*  
+* *int edgeTag*  
 
 #### EdgeData methods
 
