@@ -3,7 +3,6 @@ It represents the arena of the game and manages the logic of the game in it.
 
 #### Fields in this class:
 
-* *static final double EPS1 = 0.001, EPS2 = EPS1 * EPS1, EPS = EPS2*
 * *final dw_graph_algorithms graphAlgo*
 * *List<CL_Agent> agents* - Represents the list of agents in the game.
 * *List<CL_Pokemon> pokemons* - Represents the list of pokemons in the game.
