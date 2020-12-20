@@ -4,7 +4,7 @@ It represents a directed weighted graph.
 #### Fields in this class: <br />
 * *int MC* (Mode Count) - Counts changes in the graph<br />
 * *int nodeSize* - Represents the number of nodes in the graph.<br />
-* *int edgeSize* - Represents the number of directed edges in the graph.<br />
+* *int edgeSize* - Represents the number of directional edges in the graph.<br />
 * *HashMap<Integer, node_data> nodes* - Represents a list of all nodes in the graph.<br />
 * *HashMap<Integer, HashMap<Integer, edge_data>> edges* - A list of all nodes that each one contains its list of neighbors and each neighbor contains<br /> the data of the directed edge between the node itself and the neighbor node.<br />
 
