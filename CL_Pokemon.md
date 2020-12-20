@@ -3,12 +3,11 @@ It represents a pokemon in the game.
 
 #### Fields in this class:
 
-* *static final double EPS1 = 0.001, EPS2 = EPS1 * EPS1, EPS = EPS2*
 * *int id* 
 * *double value*
 * *int type* - Represents if the pokemon is on rising / falling edge.
 * *geo_location pos*
-* *edge_data edge* - Represents the edge which the pokemon is on.
+* *edge_data edge* 
 
 #### CL_Pokemon methods:
 
