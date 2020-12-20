@@ -12,9 +12,9 @@ It represents the set of operations applicable on a node in a directed weighted 
 #### NodeData methods
 
 * *Constructors -* <br />
-1.*Default constructor: NodeData().*<br />
-2.*Constructor: NodeData(int id).*<br />
-3.*Copy constructor: NodeData(node_data node)* - Performs a deep copy of a given node.<br />
+1. *Default constructor: NodeData().*<br />
+2. *Constructor: NodeData(int id).*<br />
+3. *Copy constructor: NodeData(node_data node)* - Performs a deep copy of a given node.<br />
 * *void setKey(int k)* - Gives a new key to the node which built in the default constructor.
 * *int getKey()* - Returns the key (id) associated with this node.
 * *geo_location getLocation()* - Returns the location of this node, if none returns null.
