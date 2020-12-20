@@ -3,7 +3,7 @@ It represents the set of operations applicable on a node in a directed weighted 
 
 ### Fields in this class:
 
-* *int key* - Each node in the graph has a unique key.
+* *int key* 
 * *String nodeInfo*  
 * *int nodeTag* 
 * *double nodeWeight*  
